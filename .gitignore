@@ -1,0 +1,17 @@
+# Ignore generated certificate artifacts
+*.key
+*.crt
+*.csr
+
+# Ignore kubeconfig snippets and local kubectl config
+*.kubeconfig
+.kube/config
+
+# Ignore cert-manager generated secret dumps and temp files
+*.pem
+*.p12
+
+# OS and editor files
+.DS_Store
+*.swp
+*~
